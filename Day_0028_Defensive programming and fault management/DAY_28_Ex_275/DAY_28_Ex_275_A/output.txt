@@ -1,0 +1,1 @@
+Current result=3500; stale and duplicate completions: PASS

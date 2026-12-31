@@ -1,0 +1,1 @@
+TX: A0 FF FF; RX measurement=0x1234; PASS

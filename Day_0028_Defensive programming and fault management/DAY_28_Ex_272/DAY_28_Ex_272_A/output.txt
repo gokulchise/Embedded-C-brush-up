@@ -1,0 +1,2 @@
+START -> write register -> repeated START -> read -> STOP
+All 8 failure positions and output preservation: PASS
