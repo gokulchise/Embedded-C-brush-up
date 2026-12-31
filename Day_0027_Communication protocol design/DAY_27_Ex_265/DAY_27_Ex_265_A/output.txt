@@ -1,0 +1,5 @@
+Failure stage 0: READY
+Failure stage 1: ROLLED BACK
+Failure stage 2: ROLLED BACK
+Failure stage 3: ROLLED BACK
+Ordered init and rollback: PASS

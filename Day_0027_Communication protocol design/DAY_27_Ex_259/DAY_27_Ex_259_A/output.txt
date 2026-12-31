@@ -1,0 +1,2 @@
+Write=0x13 Register=0xA3
+Mixed RW/W1C: PASS

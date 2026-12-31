@@ -1,0 +1,3 @@
+RX handled
+FAULT handled
+Single-snapshot dispatch: PASS

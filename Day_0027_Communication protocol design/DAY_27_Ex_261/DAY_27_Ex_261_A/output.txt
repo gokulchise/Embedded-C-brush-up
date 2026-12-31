@@ -1,0 +1,1 @@
+Shadow=0xA2; failed writes preserve shadow: PASS

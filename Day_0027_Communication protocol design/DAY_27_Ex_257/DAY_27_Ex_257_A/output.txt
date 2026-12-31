@@ -1,0 +1,2 @@
+Register=0xA5A5000B
+Permissions and reserved bits: PASS
