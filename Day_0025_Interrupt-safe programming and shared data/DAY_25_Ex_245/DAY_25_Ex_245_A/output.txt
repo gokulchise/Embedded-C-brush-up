@@ -1,0 +1,2 @@
+Prefix(5)=15; range(3..5)=12
+All checks: PASS

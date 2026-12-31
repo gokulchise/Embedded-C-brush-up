@@ -1,0 +1,9 @@
+Dispatch 5 priority 0
+Dispatch 1 priority 1
+Dispatch 3 priority 1
+Dispatch 7 priority 1
+Dispatch 2 priority 2
+Dispatch 6 priority 2
+Dispatch 0 priority 3
+Dispatch 4 priority 3
+Stable priorities, full/empty, sequence overflow: PASS
