@@ -1,1 +1,0 @@
-Three saturation checks: PASS
