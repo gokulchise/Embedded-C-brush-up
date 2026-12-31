@@ -1,0 +1,3 @@
+A: offsets=0,4,8 size=12 alignment=4 stride=12
+B: offsets=0,4,6 size=8 alignment=4 stride=8
+Layout checks: PASS

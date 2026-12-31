@@ -1,0 +1,2 @@
+FE 93 -> -365
+All 65536 encodings: PASS

@@ -1,0 +1,2 @@
+Semantic equality=YES; byte equality=NO
+Member comparison: PASS

@@ -1,0 +1,2 @@
+Original=TEMP:365; copy=XEMP:400
+Owned snapshot independence: PASS

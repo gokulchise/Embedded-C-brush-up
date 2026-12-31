@@ -1,0 +1,2 @@
+Typed allocation: tick=100 reading=400
+Effective type and ownership: PASS

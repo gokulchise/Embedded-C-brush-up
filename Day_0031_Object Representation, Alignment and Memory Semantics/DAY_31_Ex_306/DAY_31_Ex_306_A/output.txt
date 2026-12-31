@@ -1,0 +1,2 @@
+ID=2 tick=100 reading=-365 payload=AA BB CC
+Bounded decoding and output preservation: PASS

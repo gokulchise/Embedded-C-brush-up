@@ -1,0 +1,2 @@
+Native load=0x12345678
+Unaligned load and bounds: PASS
