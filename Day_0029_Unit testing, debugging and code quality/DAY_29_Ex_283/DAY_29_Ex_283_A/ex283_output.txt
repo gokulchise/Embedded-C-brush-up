@@ -1,0 +1,1 @@
+Attempt times: 0, 100, 300, 700 ms; budget: PASS

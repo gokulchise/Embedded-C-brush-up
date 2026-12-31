@@ -1,0 +1,1 @@
+Active faults cannot be cleared; history clear: PASS

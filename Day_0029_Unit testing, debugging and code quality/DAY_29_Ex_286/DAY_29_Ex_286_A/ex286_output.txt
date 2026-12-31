@@ -1,0 +1,1 @@
+Startup inhibited; trip latched; clear then new command: PASS

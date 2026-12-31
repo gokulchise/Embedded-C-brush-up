@@ -1,0 +1,1 @@
+3 bad samples trip; 2 good samples clear: PASS
