@@ -1,0 +1,1 @@
+Startup, stale measurement, reset, invalid ADC: PASS

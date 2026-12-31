@@ -1,0 +1,1 @@
+Normal -> overtemp -> reset/start -> stale; telemetry and event budget: PASS

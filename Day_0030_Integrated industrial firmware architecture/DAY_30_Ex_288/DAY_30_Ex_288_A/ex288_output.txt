@@ -1,0 +1,1 @@
+ADC endpoints, midpoint and invalid raw: PASS
