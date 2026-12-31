@@ -1,2 +1,0 @@
-Register=0xA4
-Injected read failure and bit preservation: PASS

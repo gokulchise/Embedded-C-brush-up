@@ -1,3 +1,0 @@
-A=10
-B=20
-Pool capacity, overflow, lifecycle: PASS
