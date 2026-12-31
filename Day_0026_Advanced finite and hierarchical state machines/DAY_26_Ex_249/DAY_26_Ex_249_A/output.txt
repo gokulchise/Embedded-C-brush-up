@@ -1,0 +1,1 @@
+Generation 0 newer than UINT32_MAX; ambiguity rejected: PASS

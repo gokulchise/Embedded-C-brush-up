@@ -1,0 +1,2 @@
+Legacy 2 seconds -> 2000 ms
+CRC failure -> disabled defaults: PASS

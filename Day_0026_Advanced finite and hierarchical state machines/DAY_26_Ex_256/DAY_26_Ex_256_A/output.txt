@@ -1,0 +1,3 @@
+Latest: generation=2 interval=300 enabled=0
+Corruption recovery: interval=200
+Power cuts, invalid config, CRC fallback: PASS

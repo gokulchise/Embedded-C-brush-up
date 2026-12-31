@@ -1,0 +1,1 @@
+Debounce, rollover, retry and no redundant write: PASS

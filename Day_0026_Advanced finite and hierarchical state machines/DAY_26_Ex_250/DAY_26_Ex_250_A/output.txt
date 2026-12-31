@@ -1,0 +1,1 @@
+12 partial writes rejected; erased old single slot lost: PASS
