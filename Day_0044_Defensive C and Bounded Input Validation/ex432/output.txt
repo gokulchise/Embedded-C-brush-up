@@ -1,0 +1,1 @@
+3-node chain; cycle and invalid index: PASS

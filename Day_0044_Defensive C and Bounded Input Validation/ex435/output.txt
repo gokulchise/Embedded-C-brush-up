@@ -1,0 +1,2 @@
+00 0A 1B FF
+Capacity and control-byte rendering: PASS
