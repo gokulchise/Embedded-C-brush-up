@@ -1,0 +1,1 @@
+Integer extremes accepted; ancestor violation rejected: PASS

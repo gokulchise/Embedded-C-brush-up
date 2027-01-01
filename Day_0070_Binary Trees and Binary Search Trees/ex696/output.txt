@@ -1,0 +1,2 @@
+3100 mV -> threshold 2800 mV, code 5
+5001 queries; maximum 4 probes: PASS
