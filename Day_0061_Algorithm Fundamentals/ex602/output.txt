@@ -1,0 +1,3 @@
+n=8: 32
+n=16: 80
+65792 searches passed.

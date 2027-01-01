@@ -1,0 +1,4 @@
+n=4 cap=4 total=7 last=1
+n=5 cap=8 total=12 last=5
+n=1024 cap=1024 total=2047 last=1
+1024 append prefixes verified.

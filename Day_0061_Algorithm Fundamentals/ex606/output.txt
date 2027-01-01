@@ -1,0 +1,3 @@
+Sort=120, linear miss=16, binary miss=5
+First strictly cheaper query count: 11
+18 keys and 1001 workload sizes verified.

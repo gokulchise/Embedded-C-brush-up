@@ -1,0 +1,2 @@
+15: 4, 16: 5, UINT32_MAX: 32
+65537 cases passed.

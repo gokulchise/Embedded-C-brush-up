@@ -1,0 +1,4 @@
+n=4 pairs=6
+n=8 pairs=28
+n=256 pairs=32640
+258 input cases passed.

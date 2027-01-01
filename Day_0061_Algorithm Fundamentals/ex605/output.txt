@@ -1,0 +1,2 @@
+n=256: linear=256 binary=9
+33410 search cases; 66049 budget cases passed.

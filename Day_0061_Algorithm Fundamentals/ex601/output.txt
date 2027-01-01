@@ -1,0 +1,2 @@
+n=8: 15; n=16: 31
+4097 geometric-work cases passed.
