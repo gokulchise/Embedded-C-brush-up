@@ -1,0 +1,1 @@
+Both reversals and stop/restart dead time: PASS

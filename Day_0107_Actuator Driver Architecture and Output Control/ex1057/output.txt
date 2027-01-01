@@ -1,0 +1,1 @@
+8 polarity/write outcomes: PASS

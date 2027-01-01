@@ -1,0 +1,1 @@
+100 pulse durations across rollover: PASS
