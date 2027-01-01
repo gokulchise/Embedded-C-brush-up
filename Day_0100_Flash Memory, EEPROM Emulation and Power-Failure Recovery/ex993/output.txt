@@ -1,0 +1,1 @@
+2304 compaction cut cases; at least one record retained: PASS
