@@ -1,0 +1,2 @@
+36 valid deletion positions passed.
+Invalid deletion preserves the output.

@@ -1,0 +1,2 @@
+Inserted: 10 15 20 30
+36 valid insertion positions passed.

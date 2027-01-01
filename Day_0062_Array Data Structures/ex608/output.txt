@@ -1,0 +1,2 @@
+Sum=20 min=2 max=9
+256 two-sample combinations passed.
