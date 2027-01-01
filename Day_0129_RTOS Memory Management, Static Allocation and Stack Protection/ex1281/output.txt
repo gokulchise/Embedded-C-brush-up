@@ -1,0 +1,1 @@
+1000 allocation cycles; stale token and retirement: PASS
