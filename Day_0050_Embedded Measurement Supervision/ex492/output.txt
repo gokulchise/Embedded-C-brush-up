@@ -1,0 +1,1 @@
+FIFO wrap, rejected event and loss count=1: PASS

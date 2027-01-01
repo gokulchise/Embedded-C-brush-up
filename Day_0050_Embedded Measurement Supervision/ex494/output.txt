@@ -1,0 +1,1 @@
+Mixed revisions rejected; coherent snapshot committed: PASS
