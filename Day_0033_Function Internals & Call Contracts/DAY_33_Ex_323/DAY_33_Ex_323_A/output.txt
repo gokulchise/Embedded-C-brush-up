@@ -1,0 +1,2 @@
+Result=300; live allocations=0
+All cleanup paths: PASS

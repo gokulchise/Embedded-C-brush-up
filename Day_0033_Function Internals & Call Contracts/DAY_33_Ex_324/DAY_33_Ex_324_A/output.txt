@@ -1,0 +1,2 @@
+Nested calls=2; same-instance rejections=2
+Reentrancy policy: PASS

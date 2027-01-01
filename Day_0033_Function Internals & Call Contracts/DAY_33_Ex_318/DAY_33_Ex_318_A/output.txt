@@ -1,0 +1,2 @@
+Average=250
+Minimum extent and bounded wrapper: PASS

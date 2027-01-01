@@ -1,0 +1,2 @@
+ID=2 Voltage=3.30 Reading=-365
+Variadic promotions and schema checks: PASS

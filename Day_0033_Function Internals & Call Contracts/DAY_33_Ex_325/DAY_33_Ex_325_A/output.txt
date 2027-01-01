@@ -1,0 +1,2 @@
+Progress: 3, 6, 7; sum=28
+Continuation and budget: PASS

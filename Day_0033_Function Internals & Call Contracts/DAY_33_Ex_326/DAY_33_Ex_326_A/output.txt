@@ -1,0 +1,2 @@
+RUNNING at 1200 RPM
+Typed commands and transactional state: PASS

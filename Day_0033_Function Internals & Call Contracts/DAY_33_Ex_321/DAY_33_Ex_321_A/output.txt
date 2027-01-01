@@ -1,0 +1,4 @@
+u16=3500
+i32=-365
+float=3.30
+Typed dispatch and single evaluation: PASS

@@ -1,0 +1,8 @@
+main.c: In function 'main':
+main.c:7:27: error: '_Generic' selector of type 'void *' is not compatible with any association
+    7 | #define PRINT(x) _Generic((x),uint16_t:print_u16,int32_t:print_i32,float:print_float)((x))
+      |                           ^
+main.c:15:11: note: in expansion of macro 'PRINT'
+   15 |     (void)PRINT((void *)0);
+      |           ^~~~~
+Unsupported type compilation rejected: PASS
