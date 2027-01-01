@@ -1,0 +1,1 @@
+Injected clock: 99 ms fresh, 100 ms stale across wrap: PASS

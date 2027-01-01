@@ -1,0 +1,1 @@
+Full registry, stale handle, exhaustion: PASS

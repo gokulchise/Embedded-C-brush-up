@@ -1,0 +1,1 @@
+Two instances; wrap, read failure, expiry, recovery and config rollback: PASS
