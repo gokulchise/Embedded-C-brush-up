@@ -1,0 +1,2 @@
+Nearest to 300: 200
+Verified 65536 targets and empty input.

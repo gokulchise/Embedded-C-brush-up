@@ -1,0 +1,2 @@
+First 7: 14
+Verified 8514 exponential searches.

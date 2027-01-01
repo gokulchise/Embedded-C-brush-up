@@ -1,0 +1,2 @@
+lower(3)=1; lower(4)=3
+Verified 980 lower-bound cases.
