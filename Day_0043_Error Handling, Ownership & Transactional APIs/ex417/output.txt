@@ -1,0 +1,1 @@
+ADC=1650 mV; typed status and preservation: PASS

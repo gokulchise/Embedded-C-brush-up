@@ -1,0 +1,1 @@
+Move ownership; occupied and self-move rejection: PASS

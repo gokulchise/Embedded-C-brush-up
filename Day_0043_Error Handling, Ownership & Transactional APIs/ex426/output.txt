@@ -1,0 +1,2 @@
+Final interval=500 gain=5
+Validation, both write failures, compensation, unknown-state blocking and readback: PASS
