@@ -1,0 +1,6 @@
+#include "module.h"
+#include <assert.h>
+#include <stdio.h>
+#include <math.h>
+
+int main(void){for(unsigned h=0;h<46656;++h){Motor m={0};unsigned code=h;State state=STOPPED;int duty=0,integ=0;for(unsigned i=0;i<6;++i){unsigned e=code%6;code/=6;if(e==0){assert(start(&m,300)==(state==STOPPED));if(state==STOPPED){state=RUNNING;duty=0;integ=0;}}else if(e==1){stop(&m);if(state!=LOCKED)state=STOPPED;duty=0;integ=0;}else if(e==2){assert(reset(&m,true)==(state==LOCKED));if(state==LOCKED){state=STOPPED;duty=0;integ=0;}}else if(e==3){assert(step(&m,false,0)==0);if(state==RUNNING){state=LOCKED;duty=0;integ=0;}}else{unsigned speed=e==4?200:800;if(state==RUNNING){int err=300-(int)speed;int candidate=integ+err;if(candidate<0)candidate=0;if(candidate>1000)candidate=1000;int total=2*err+candidate;if((err>=0||total>=0)&&(err<=0||total<=1000))integ=candidate;duty=2*err+integ;if(duty<0)duty=0;if(duty>1000)duty=1000;}assert(step(&m,true,(uint16_t)speed)==duty);}assert(m.state==state&&m.duty==duty&&m.integral==integ);}}Motor m={0};assert(start(&m,300));assert(step(&m,true,200)==300);assert(step(&m,true,200)==400);assert(step(&m,true,1001)==0&&m.state==LOCKED);assert(!reset(&m,false));assert(!start(&m,300));stop(&m);assert(m.state==LOCKED);assert(reset(&m,true)&&m.state==STOPPED);puts("46656 histories; 279936 motor states; invalid feedback latch: PASS");}

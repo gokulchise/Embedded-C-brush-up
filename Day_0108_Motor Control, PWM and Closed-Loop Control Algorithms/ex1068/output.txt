@@ -1,0 +1,1 @@
+100 divider targets; 84 MHz example: PASS
