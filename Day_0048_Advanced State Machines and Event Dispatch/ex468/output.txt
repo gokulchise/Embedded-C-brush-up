@@ -1,0 +1,1 @@
+8 guard combinations; rejection preserves state: PASS

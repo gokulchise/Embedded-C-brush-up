@@ -1,0 +1,1 @@
+TRIP -> STOP -> START; coalescing: PASS
