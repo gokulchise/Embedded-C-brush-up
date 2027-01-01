@@ -1,0 +1,1 @@
+Combined I2C transfer, error and address rejection: PASS
