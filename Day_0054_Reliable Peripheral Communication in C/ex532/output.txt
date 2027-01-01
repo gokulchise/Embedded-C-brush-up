@@ -1,0 +1,1 @@
+SDA release at pulse 4; 9-pulse limit and SCL stuck: PASS

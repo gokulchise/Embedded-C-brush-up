@@ -1,0 +1,2 @@
+10 bytes at 115200 baud, 8N1: 869 us
+Duration and invalid framing: PASS
