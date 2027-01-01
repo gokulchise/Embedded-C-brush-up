@@ -1,0 +1,2 @@
+1024 frame cases: PASS
+PASS: host test double (not kernel execution)
