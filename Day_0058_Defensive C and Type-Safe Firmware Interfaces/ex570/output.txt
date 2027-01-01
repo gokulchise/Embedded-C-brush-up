@@ -1,0 +1,1 @@
+65536 mode/flag pairs verified; 12 accepted

@@ -1,0 +1,1 @@
+9261 configuration cases; fractional excess rejected

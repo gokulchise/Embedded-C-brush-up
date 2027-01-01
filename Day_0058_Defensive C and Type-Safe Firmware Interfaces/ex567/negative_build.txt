@@ -1,0 +1,9 @@
+/mnt/data/c_mastery_final/day58/ex567/main.c: In function ‘main’:
+/mnt/data/c_mastery_final/day58/ex567/main.c:24:16: error: incompatible type for argument 1 of ‘high’
+   24 |     (void)high(current, limit);
+      |                ^~~~~~~
+      |                |
+      |                Milliamps
+/mnt/data/c_mastery_final/day58/ex567/main.c:9:29: note: expected ‘Millivolts’ but argument is of type ‘Milliamps’
+    9 | static bool high(Millivolts v, Millivolts limit)
+      |                  ~~~~~~~~~~~^

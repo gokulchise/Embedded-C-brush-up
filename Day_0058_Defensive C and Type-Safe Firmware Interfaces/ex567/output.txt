@@ -1,0 +1,1 @@
+10001 voltage tests passed; current=120 mA

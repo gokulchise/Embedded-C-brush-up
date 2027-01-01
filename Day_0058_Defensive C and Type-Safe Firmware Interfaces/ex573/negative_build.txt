@@ -1,0 +1,7 @@
+/mnt/data/c_mastery_final/day58/ex573/main.c: In function ‘main’:
+/mnt/data/c_mastery_final/day58/ex573/main.c:10:26: error: ‘_Generic’ selector of type ‘const uint32_t *’ {aka ‘const unsigned int *’} is not compatible with any association
+   10 | #define READ(p) _Generic((p), const Voltage *: read_voltage, \
+      |                          ^
+/mnt/data/c_mastery_final/day58/ex573/main.c:25:11: note: in expansion of macro ‘READ’
+   25 |     (void)READ(&wrong);
+      |           ^~~~
