@@ -1,0 +1,1 @@
+729 weighted schedules; 46656 reference subsets: PASS

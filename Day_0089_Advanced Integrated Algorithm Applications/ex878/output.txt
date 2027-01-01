@@ -1,0 +1,1 @@
+1296 occupancy configurations; invalid rollback: PASS

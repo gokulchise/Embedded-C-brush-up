@@ -1,0 +1,1 @@
+256 rolling variance numerators: PASS

@@ -1,0 +1,1 @@
+6561 majority arrays; no-majority rollback: PASS

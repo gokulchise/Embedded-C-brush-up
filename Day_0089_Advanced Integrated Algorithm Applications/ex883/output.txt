@@ -1,0 +1,1 @@
+25 batch configurations; atomic rollback: PASS
