@@ -1,0 +1,1 @@
+Safety passed; four of six delays meet progress bound.

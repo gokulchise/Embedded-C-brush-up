@@ -1,0 +1,4 @@
+CAP=1: 100 FIFO cycles passed.
+CAP=3: 100 FIFO cycles passed.
+CAP=8: 100 FIFO cycles passed.
+CAP=16: 100 FIFO cycles passed.
