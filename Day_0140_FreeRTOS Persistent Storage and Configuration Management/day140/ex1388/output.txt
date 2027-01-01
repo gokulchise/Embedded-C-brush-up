@@ -1,0 +1,2 @@
+64064 codec round trips: PASS
+PASS: host test double (not kernel execution)

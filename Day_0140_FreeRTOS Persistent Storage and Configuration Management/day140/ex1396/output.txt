@@ -1,0 +1,2 @@
+12012 simulated power-cut cases; 80 bit corruptions; ambiguous revision rejection: PASS
+PASS: host test double (not kernel execution)

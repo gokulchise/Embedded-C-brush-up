@@ -1,0 +1,2 @@
+4096 slot selections: PASS
+PASS: host test double (not kernel execution)

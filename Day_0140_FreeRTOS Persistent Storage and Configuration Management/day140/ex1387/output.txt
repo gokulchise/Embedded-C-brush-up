@@ -1,0 +1,2 @@
+800 config decisions: PASS
+PASS: host test double (not kernel execution)
