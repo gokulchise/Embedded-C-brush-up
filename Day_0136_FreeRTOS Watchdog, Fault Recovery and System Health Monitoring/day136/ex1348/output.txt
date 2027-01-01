@@ -1,0 +1,2 @@
+1000 health epochs; stale and duplicate rejection: PASS
+PASS: host test double (not kernel execution)

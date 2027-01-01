@@ -1,0 +1,2 @@
+32 watchdog refresh decisions: PASS
+PASS: host test double (not kernel execution)

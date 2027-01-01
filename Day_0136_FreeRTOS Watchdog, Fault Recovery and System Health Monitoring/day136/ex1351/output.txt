@@ -1,0 +1,2 @@
+49152 boot health states: PASS
+PASS: host test double (not kernel execution)

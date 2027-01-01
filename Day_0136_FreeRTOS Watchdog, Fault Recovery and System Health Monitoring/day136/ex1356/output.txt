@@ -1,0 +1,2 @@
+163840 watchdog state checks; queue, loss and refresh failure: PASS
+PASS: host test double (not kernel execution)

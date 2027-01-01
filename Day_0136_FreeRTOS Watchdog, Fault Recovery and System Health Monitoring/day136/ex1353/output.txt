@@ -1,0 +1,2 @@
+256 records; 10240 single-bit corruptions rejected: PASS
+PASS: host test double (not kernel execution)

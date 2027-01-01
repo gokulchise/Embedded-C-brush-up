@@ -1,0 +1,2 @@
+32768 heartbeat freshness cases: PASS
+PASS: host test double (not kernel execution)

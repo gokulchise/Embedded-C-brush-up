@@ -1,0 +1,2 @@
+1000 retry intervals; rollover: PASS
+PASS: host test double (not kernel execution)
