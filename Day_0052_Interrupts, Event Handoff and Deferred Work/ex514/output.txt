@@ -1,0 +1,1 @@
+65536 starting positions; rollover interval=10: PASS

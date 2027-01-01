@@ -1,0 +1,1 @@
+ISR budget=3 foreground=2; 7 queued, 2 lost; FIFO and wrap: PASS

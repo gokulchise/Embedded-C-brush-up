@@ -1,0 +1,1 @@
+Ping-pong ownership; no reuse while reading: PASS

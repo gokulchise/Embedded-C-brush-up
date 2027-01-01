@@ -1,0 +1,1 @@
+ISR budget=2; full FIFO and deferred drain: PASS
