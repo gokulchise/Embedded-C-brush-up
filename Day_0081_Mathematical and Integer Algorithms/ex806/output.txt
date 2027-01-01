@@ -1,0 +1,2 @@
+1 MHz -> 1 kHz: PSC=3 ARR=249 achieved=1000.000 Hz
+128 exhaustive divider comparisons; rollback: PASS
