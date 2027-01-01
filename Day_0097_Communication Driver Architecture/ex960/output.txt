@@ -1,0 +1,1 @@
+16 SPI failure combinations: PASS

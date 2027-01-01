@@ -1,0 +1,1 @@
+9600 DMA descriptor combinations; address limit: PASS
