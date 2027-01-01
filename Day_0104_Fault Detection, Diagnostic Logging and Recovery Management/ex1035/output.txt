@@ -1,0 +1,1 @@
+1024 retained records; 40960 bit corruptions rejected: PASS
