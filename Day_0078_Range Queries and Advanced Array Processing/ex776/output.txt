@@ -1,0 +1,2 @@
+Example sum=400 min=50 max=250
+9216 dynamic range statistics; rollback: PASS

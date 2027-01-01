@@ -1,0 +1,1 @@
+36 static minimum queries: PASS
