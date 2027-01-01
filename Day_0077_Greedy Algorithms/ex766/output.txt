@@ -1,0 +1,1 @@
+1296 job sets; 20736 subset checks; rollback: PASS

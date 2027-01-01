@@ -1,0 +1,1 @@
+Minimum total completion time=21; six permutations: PASS

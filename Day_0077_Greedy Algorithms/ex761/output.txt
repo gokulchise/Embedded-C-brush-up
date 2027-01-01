@@ -1,0 +1,1 @@
+Maximum lateness=2; 6 permutations: PASS
