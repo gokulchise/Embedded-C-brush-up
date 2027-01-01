@@ -1,0 +1,1 @@
+1000 inserts; latest samples and saturated loss: PASS
