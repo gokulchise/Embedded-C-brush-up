@@ -1,0 +1,1 @@
+Valid permutation and 5 corrupt candidates: PASS

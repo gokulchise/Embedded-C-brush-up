@@ -1,0 +1,1 @@
+64 descending lengths; n=64 comparisons=2016: PASS

@@ -1,0 +1,1 @@
+24 valid permutations, 232 duplicate rejections, 144 lookup checks: PASS

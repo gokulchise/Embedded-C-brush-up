@@ -1,0 +1,1 @@
+729 reversal and idempotence cases: PASS
