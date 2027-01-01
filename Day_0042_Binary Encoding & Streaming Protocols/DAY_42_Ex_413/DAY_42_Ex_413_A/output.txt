@@ -1,0 +1,1 @@
+CRC-8=F4; 65536 transitions: PASS

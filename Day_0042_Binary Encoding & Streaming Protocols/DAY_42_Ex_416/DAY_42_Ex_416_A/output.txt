@@ -1,0 +1,2 @@
+01 AC 02 E9 34 E2 99
+Sequence=300 samples=-365,1250; 56 bit flips and truncations: PASS

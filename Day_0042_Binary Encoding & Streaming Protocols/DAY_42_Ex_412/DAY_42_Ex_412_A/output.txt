@@ -1,0 +1,1 @@
+Checksum=220D; every split and odd byte: PASS

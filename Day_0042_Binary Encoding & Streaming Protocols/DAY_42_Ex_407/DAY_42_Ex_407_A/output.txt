@@ -1,0 +1,3 @@
+First field=5
+Second field=294
+Cursor rollback: PASS
