@@ -1,0 +1,1 @@
+8 budgets; invalid category stops scan: PASS
