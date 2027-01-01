@@ -1,0 +1,1 @@
+5 acquisition failure positions; reverse cleanup: PASS
