@@ -1,0 +1,2 @@
+279936 trace supervisor states; deadline boundaries: PASS
+PASS: host test double (not kernel execution)

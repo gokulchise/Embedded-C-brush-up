@@ -1,0 +1,2 @@
+10000 latency samples; rollover: PASS
+PASS: host test double (not kernel execution)

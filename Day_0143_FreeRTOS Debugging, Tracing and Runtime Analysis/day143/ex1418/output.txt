@@ -1,0 +1,2 @@
+49152 trace states: PASS
+PASS: host test double (not kernel execution)
