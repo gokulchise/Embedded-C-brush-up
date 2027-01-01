@@ -1,0 +1,32 @@
+gcc (Debian 14.2.0-19) 14.2.0
+Strict C11 warnings as errors, ASan and UBSan: 10/10 passed.
+
+ex777:
+First sync offset: 1; binary and boundary tests passed.
+
+ex778:
+2048 prefix entries verified.
+
+ex779:
+20480 KMP/reference searches passed.
+
+ex780:
+8 fragmentation splits; 3 overlapping matches each: PASS
+
+ex781:
+4096 searches; deliberate hash collision rejected.
+
+ex782:
+2048 Z entries verified.
+
+ex783:
+2048 exact-period cases passed.
+
+ex784:
+Exact lookup, shared prefixes, invalid/full rollback: PASS
+
+ex785:
+102400 wildcard/reference cases passed.
+
+ex786:
+19 fragmentation splits; 33110 byte-mask comparisons passed.
