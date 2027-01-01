@@ -1,0 +1,1 @@
+256 frame round-trips; 14336 single-bit corruptions rejected: PASS
