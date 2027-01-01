@@ -1,0 +1,1 @@
+1728 occupancy/budget/cursor/streak configurations; FIFO and overflow: PASS
