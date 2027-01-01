@@ -1,0 +1,1 @@
+10500 scheduler ticks; idle=1300; misses=0,0,0: PASS
