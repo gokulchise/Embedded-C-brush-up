@@ -1,0 +1,1 @@
+1024 configuration cases; rollback: PASS

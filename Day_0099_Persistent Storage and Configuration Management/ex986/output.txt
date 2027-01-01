@@ -1,0 +1,1 @@
+4096 configuration round-trips; 229376 bit corruptions rejected: PASS
