@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   1623	    596	    288	   2507	    9cb	inspect_elf
