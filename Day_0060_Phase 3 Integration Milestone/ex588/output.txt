@@ -1,0 +1,2 @@
+823296 ADC/calibration pairs verified.
+Midscale: 1650 mV

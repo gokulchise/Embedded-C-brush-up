@@ -1,0 +1,1 @@
+1536 interruption/slot/generation cases verified.

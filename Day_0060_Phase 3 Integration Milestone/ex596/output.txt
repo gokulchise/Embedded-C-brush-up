@@ -1,0 +1,2 @@
+117649 histories; 705894 event transitions checked.
+117649 extra silence checks; directed recovery passed.

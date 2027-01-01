@@ -1,0 +1,2 @@
+65536 values and 65536 corrupted checks tested.
+5001 valid voltages; rejected outputs preserved.
