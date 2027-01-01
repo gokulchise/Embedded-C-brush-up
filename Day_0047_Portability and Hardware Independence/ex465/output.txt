@@ -1,0 +1,1 @@
+Temperature=365; unsupported and failed reads: PASS

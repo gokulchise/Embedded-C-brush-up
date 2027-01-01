@@ -1,0 +1,5 @@
+8-bit midpoint=5020/10000
+10-bit midpoint=5005/10000
+12-bit midpoint=5001/10000
+16-bit midpoint=5000/10000
+70912 raw codes; endpoints and monotonicity: PASS

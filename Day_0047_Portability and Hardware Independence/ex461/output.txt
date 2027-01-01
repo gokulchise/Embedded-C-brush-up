@@ -1,0 +1,2 @@
+Native enum=4 bytes; valid IDs=10 2A 64 (hex)
+All 256 wire IDs: PASS

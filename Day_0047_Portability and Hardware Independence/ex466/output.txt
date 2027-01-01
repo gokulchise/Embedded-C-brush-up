@@ -1,0 +1,2 @@
+AA 01 10 27 10 8C
+10/12-bit full-scale equivalence; capability, range and failure rollback: PASS

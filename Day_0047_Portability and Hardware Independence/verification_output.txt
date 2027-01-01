@@ -1,0 +1,34 @@
+=== ex457 ===
+Plain char signed: yes
+00 80 FF
+Binary octets: PASS
+=== ex458 ===
+65535 * 65535 = 4294836225
+Widen before multiplication: PASS
+=== ex459 ===
+u32=4294967295 i32=-2147483648
+Array size=8 bytes; distance=3 elements
+Portable formatting: PASS
+=== ex460 ===
+12 34 56
+24-bit boundaries and rollback: PASS
+=== ex461 ===
+Native enum=4 bytes; valid IDs=10 2A 64 (hex)
+All 256 wire IDs: PASS
+=== ex462 ===
+Channels=4 clock=84000000 Hz; PASS
+=== ex463 ===
+1 ms @ 128 Hz = 1 tick
+100 ms @ 128 Hz = 13 ticks
+Ceiling and overflow: PASS
+=== ex464 ===
+8-bit midpoint=5020/10000
+10-bit midpoint=5005/10000
+12-bit midpoint=5001/10000
+16-bit midpoint=5000/10000
+70912 raw codes; endpoints and monotonicity: PASS
+=== ex465 ===
+Temperature=365; unsupported and failed reads: PASS
+=== ex466 ===
+AA 01 10 27 10 8C
+10/12-bit full-scale equivalence; capability, range and failure rollback: PASS

@@ -1,0 +1,3 @@
+Plain char signed: yes
+00 80 FF
+Binary octets: PASS

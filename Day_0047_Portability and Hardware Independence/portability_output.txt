@@ -1,0 +1,17 @@
+=== -fsigned-char ===
+Plain char signed: yes
+00 80 FF
+Binary octets: PASS
+=== -funsigned-char ===
+Plain char signed: no
+00 80 FF
+Binary octets: PASS
+=== Short enums ===
+Native enum=1 bytes; valid IDs=10 2A 64 (hex)
+All 256 wire IDs: PASS
+=== Alternate configuration ===
+Channels=8 clock=168000000 Hz; PASS
+Rejected -DCHANNELS=0: PASS
+Rejected -DCHANNELS=9: PASS
+Rejected -DCLOCK_HZ=0: PASS
+Rejected -DCLOCK_HZ=200000000: PASS
