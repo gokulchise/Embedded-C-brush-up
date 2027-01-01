@@ -1,0 +1,2 @@
+Last=400 Count=2
+Typed callback lifetime: PASS

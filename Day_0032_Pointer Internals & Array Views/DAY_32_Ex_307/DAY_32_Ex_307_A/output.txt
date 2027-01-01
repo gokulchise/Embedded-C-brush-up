@@ -1,0 +1,5 @@
+Row 0 sum=10
+Row 1 sum=26
+Row 2 sum=42
+Row stride=16 bytes; matrix size=48 bytes
+Array pointer checks: PASS

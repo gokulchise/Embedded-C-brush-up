@@ -1,0 +1,3 @@
+0x1234
+0xABCD
+Cursor and output preserved on failure: PASS
