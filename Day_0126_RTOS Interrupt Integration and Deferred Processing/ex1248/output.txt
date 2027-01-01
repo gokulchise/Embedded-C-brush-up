@@ -1,0 +1,1 @@
+1024 atomic counter batches; saturation: PASS

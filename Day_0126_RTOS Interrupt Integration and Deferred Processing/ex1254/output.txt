@@ -1,0 +1,1 @@
+1000 DMA token cycles: PASS
