@@ -1,0 +1,1 @@
+20000 opposite-direction transfers; balances conserved: PASS
