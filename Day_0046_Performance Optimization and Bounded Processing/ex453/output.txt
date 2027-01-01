@@ -1,0 +1,2 @@
+AoS=48 B SoA=28 B; sum=1000
+Equivalent measurements: PASS

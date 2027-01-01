@@ -1,0 +1,41 @@
+=== ex447 ===
+First match: 1 comparison
+Last match: 3 comparisons
+Absent: 4 comparisons
+Early exit and worst-case work: PASS
+=== ex448 ===
+Channel 2: 305
+Compact lookup, absent channel and overflow: PASS
+=== ex449 ===
+Mask=80000089 visits=4
+65536 masks: PASS
+=== ex450 ===
+sum=10
+sum=30
+sum=60
+sum=100
+sum=140
+Rolling sum/reference: PASS
+=== ex451 ===
+[1,4) sum=90
+21 ranges and capacity: PASS
+=== ex452 ===
+Processed=3 next=3
+Processed=3 next=6
+Processed=1 next=7
+Sum=28; budget PASS
+=== ex453 ===
+AoS=48 B SoA=28 B; sum=1000
+Equivalent measurements: PASS
+=== ex454 ===
+UINT32_MAX % 8 = 7
+32768 equivalence checks: PASS
+=== ex455 ===
+Old=630 New=410
+Transactional refresh: PASS
+=== ex456 ===
+Processed=2 energy=500 alarm=OFF
+Processed=4 energy=3000 alarm=OFF
+Processed=6 energy=8600 alarm=ON
+Processed=8 energy=6100 alarm=ON
+Budget, rolling energy and maximum samples: PASS

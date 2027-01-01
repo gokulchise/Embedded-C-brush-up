@@ -1,0 +1,2 @@
+Channel 2: 305
+Compact lookup, absent channel and overflow: PASS

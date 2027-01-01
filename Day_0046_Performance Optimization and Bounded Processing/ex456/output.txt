@@ -1,0 +1,5 @@
+Processed=2 energy=500 alarm=OFF
+Processed=4 energy=3000 alarm=OFF
+Processed=6 energy=8600 alarm=ON
+Processed=8 energy=6100 alarm=ON
+Budget, rolling energy and maximum samples: PASS

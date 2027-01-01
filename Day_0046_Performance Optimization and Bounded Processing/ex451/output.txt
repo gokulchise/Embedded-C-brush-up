@@ -1,0 +1,2 @@
+[1,4) sum=90
+21 ranges and capacity: PASS

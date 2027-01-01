@@ -1,0 +1,2 @@
+UINT32_MAX % 8 = 7
+32768 equivalence checks: PASS

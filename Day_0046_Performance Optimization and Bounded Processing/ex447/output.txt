@@ -1,0 +1,4 @@
+First match: 1 comparison
+Last match: 3 comparisons
+Absent: 4 comparisons
+Early exit and worst-case work: PASS

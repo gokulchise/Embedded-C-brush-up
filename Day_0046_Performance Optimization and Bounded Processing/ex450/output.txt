@@ -1,0 +1,6 @@
+sum=10
+sum=30
+sum=60
+sum=100
+sum=140
+Rolling sum/reference: PASS

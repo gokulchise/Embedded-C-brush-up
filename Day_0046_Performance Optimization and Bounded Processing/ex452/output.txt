@@ -1,0 +1,4 @@
+Processed=3 next=3
+Processed=3 next=6
+Processed=1 next=7
+Sum=28; budget PASS
