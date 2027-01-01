@@ -1,0 +1,2 @@
+1024 static memory budget boundaries: PASS
+PASS: host test double (not kernel execution)
