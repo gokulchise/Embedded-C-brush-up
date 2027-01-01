@@ -1,0 +1,1 @@
+3 directed entries; invalid endpoints rejected: PASS

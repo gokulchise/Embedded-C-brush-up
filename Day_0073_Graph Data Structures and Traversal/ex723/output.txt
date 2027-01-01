@@ -1,0 +1,1 @@
+Tree, triangle, removed edge, self-loop: PASS
