@@ -1,0 +1,1 @@
+Successful startup, 5 injected failures, reverse cleanup, cycle rejection: PASS

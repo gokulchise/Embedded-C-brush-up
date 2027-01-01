@@ -1,0 +1,1 @@
+Distances 0 3 1 4 INF; negative edge rejected: PASS

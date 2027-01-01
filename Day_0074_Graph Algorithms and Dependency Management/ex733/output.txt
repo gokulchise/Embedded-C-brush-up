@@ -1,0 +1,1 @@
+4 connected devices, one isolated; redundant union: PASS

@@ -1,0 +1,1 @@
+DAG cost -1; cyclic input rejected: PASS
