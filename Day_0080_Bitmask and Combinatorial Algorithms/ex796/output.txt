@@ -1,0 +1,2 @@
+All fault classes: cost=11 ticks, mask=0x30
+4096 plans; 262144 reference subsets; rollback: PASS

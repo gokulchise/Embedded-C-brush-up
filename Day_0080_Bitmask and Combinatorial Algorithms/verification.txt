@@ -1,0 +1,33 @@
+gcc (Debian 14.2.0-19) 14.2.0
+Strict C11 warnings as errors, ASan and UBSan: 10/10 passed.
+
+ex787:
+65536 masks and all-ones case passed.
+
+ex788:
+65536 sparse dispatch masks plus bit 31: PASS
+
+ex789:
+256 masks; 6561 submasks verified.
+
+ex790:
+45 N/K combinations verified.
+
+ex791:
+288 capability-bit comparisons passed.
+
+ex792:
+256 allocation and 2304 release cases passed.
+
+ex793:
+65536 compatibility matrices passed.
+
+ex794:
+1600 subset sums verified.
+
+ex795:
+4096 load sets and shift boundary passed.
+
+ex796:
+All fault classes: cost=11 ticks, mask=0x30
+4096 plans; 262144 reference subsets; rollback: PASS

@@ -1,0 +1,1 @@
+1600 subset sums verified.
