@@ -1,0 +1,1 @@
+1551 PUBLISH capacity cases: PASS
