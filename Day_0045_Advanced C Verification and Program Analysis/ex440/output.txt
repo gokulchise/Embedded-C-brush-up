@@ -1,0 +1,1 @@
+10000 operations; full=941 empty=983; invariants PASS

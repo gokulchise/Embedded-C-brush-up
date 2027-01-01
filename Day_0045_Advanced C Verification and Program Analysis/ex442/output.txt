@@ -1,0 +1,6 @@
+Failure stage -1: released=4 live=0
+Failure stage 0: released=0 live=0
+Failure stage 1: released=1 live=0
+Failure stage 2: released=2 live=0
+Failure stage 3: released=3 live=0
+All resource-ledger schedules: PASS

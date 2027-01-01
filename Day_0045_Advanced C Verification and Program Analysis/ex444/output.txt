@@ -1,0 +1,2 @@
+Original length=5
+Regression fixture={-5}; buggy=0 correct=-5; PASS
