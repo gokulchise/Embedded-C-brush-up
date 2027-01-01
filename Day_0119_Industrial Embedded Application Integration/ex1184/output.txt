@@ -1,0 +1,1 @@
+4096 weighted averages: PASS
