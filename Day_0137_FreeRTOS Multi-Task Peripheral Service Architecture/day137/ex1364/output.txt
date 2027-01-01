@@ -1,0 +1,2 @@
+5472 UART progress cases: PASS
+PASS: host test double (not kernel execution)
