@@ -1,0 +1,2 @@
+10240 single-bit corruptions: PASS
+PASS: host test double (not kernel execution)

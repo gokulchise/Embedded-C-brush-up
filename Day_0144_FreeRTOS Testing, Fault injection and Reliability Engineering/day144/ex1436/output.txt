@@ -1,0 +1,2 @@
+1572864 actuator supervisor states; recovery and saturation: PASS
+PASS: host test double (not kernel execution)
