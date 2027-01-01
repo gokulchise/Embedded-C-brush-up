@@ -1,0 +1,1 @@
+8 pushes, 8 pops and empty pop verified.
