@@ -1,0 +1,1 @@
+Stable six-entry merge; capacity rollback: PASS
