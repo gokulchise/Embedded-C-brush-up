@@ -1,0 +1,2 @@
+8 periodic phase increments checked
+PASS: host test double (not kernel execution)

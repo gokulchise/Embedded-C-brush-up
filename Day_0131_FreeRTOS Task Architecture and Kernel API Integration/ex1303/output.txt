@@ -1,0 +1,2 @@
+Suspend and resume checked
+PASS: host test double (not kernel execution)

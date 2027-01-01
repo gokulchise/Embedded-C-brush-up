@@ -1,0 +1,2 @@
+8 relative delays checked
+PASS: host test double (not kernel execution)

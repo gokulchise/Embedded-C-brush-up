@@ -1,0 +1,1 @@
+PASS: syntax/type check against restricted host test double; NOT RUN. Real FreeRTOS kernel and concurrent task execution unverified.

@@ -1,0 +1,2 @@
+Reported unused stack units: 123 (port dependent)
+PASS: host test double (not kernel execution)
