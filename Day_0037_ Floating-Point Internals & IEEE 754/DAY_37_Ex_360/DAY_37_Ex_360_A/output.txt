@@ -1,0 +1,2 @@
+-0 == +0: YES; normalized sign: 0
+Signed zero policy PASS

@@ -1,0 +1,5 @@
+nearest: 2 -2
+down: 2 -3
+up: 3 -2
+toward zero: 2 -2
+Rounding modes and environment restore PASS

@@ -1,0 +1,2 @@
+-13.25: 0xC1540000 sign=1 exponent=130 fraction=0x540000
+Binary32 fields PASS

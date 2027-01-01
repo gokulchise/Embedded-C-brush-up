@@ -1,0 +1,2 @@
+Accepted temperature=36.5 C
+NaN/Inf/range/length rejection, endpoints and zero normalization PASS

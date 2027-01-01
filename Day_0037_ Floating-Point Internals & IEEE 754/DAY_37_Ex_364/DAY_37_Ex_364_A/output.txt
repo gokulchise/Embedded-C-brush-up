@@ -1,0 +1,2 @@
+Naive=inf hypotf=1.41421358e+20
+Magnitude PASS

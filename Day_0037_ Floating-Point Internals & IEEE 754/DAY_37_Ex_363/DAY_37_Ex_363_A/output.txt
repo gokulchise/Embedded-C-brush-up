@@ -1,0 +1,2 @@
+Separate=0 Fused=-1.42108547e-14
+Intermediate rounding PASS
