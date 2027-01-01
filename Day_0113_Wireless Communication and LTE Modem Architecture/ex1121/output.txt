@@ -1,0 +1,2 @@
+AT+CGDCONT=1,"IP","internet"
+127 character checks; capacity: PASS
