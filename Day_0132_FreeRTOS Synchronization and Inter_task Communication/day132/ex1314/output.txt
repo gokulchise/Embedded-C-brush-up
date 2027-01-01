@@ -1,0 +1,2 @@
+Notification counts returned: 3, 2, 0
+PASS: host test double (not kernel execution)

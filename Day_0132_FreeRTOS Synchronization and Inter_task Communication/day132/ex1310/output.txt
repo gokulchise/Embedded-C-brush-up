@@ -1,0 +1,2 @@
+Binary semaphore empty/full transitions checked
+PASS: host test double (not kernel execution)

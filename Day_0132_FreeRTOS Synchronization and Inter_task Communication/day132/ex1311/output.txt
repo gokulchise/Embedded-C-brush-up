@@ -1,0 +1,2 @@
+Counting semaphore capacity 3 checked
+PASS: host test double (not kernel execution)

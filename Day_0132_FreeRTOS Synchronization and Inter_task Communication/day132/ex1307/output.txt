@@ -1,0 +1,2 @@
+FIFO order and full/empty rejection checked
+PASS: host test double (not kernel execution)

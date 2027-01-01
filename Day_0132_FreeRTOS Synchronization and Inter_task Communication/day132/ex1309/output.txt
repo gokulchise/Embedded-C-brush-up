@@ -1,0 +1,2 @@
+Latest measurement: 300
+PASS: host test double (not kernel execution)

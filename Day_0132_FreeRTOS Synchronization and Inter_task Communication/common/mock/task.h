@@ -1,0 +1,23 @@
+#ifndef MOCK_TASK_H
+#define MOCK_TASK_H
+#include "FreeRTOS.h"
+typedef enum {eRunning,eReady,eBlocked,eSuspended,eDeleted,eInvalid} eTaskState;
+typedef void (*TaskFunction_t)(void *);
+typedef struct {const char *name;UBaseType_t priority; eTaskState state;uint32_t notification;} StaticTask_t;
+typedef StaticTask_t *TaskHandle_t;
+TaskHandle_t xTaskCreateStatic(TaskFunction_t fn,const char *name,uint32_t depth,void *arg,UBaseType_t prio,StackType_t *stack,StaticTask_t *tcb);
+TaskHandle_t xTaskGetCurrentTaskHandle(void);
+const char *pcTaskGetName(TaskHandle_t t);
+UBaseType_t uxTaskPriorityGet(TaskHandle_t t);
+void vTaskPrioritySet(TaskHandle_t t,UBaseType_t p);
+void vTaskDelete(TaskHandle_t t);
+void vTaskSuspend(TaskHandle_t t);
+void vTaskResume(TaskHandle_t t);
+eTaskState eTaskGetState(TaskHandle_t t);
+TickType_t xTaskGetTickCount(void);
+void vTaskDelay(TickType_t n);
+BaseType_t xTaskDelayUntil(TickType_t *phase,TickType_t period);
+UBaseType_t uxTaskGetStackHighWaterMark(TaskHandle_t t);
+BaseType_t xTaskNotifyGive(TaskHandle_t t);
+uint32_t ulTaskNotifyTake(BaseType_t clear,TickType_t wait);
+#endif
