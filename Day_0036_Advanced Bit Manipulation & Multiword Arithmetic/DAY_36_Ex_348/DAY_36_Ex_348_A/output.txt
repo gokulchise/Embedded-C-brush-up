@@ -1,0 +1,1 @@
+0xFB (8 bits) = -5; sign extension PASS

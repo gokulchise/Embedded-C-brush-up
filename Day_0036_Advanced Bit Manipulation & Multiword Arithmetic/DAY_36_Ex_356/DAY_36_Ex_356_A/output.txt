@@ -1,0 +1,2 @@
+12 35 00 00 00 00
+Carry, overflow rollback and snapshot bounds PASS

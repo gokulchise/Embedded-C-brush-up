@@ -1,0 +1,2 @@
+Rank before channel 7=2; select(2)=7
+Channel map PASS
