@@ -1,0 +1,1 @@
+100 high-pass step samples; DC decay: PASS

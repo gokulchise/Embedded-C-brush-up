@@ -1,0 +1,1 @@
+RMS=32768 at signed minimum: PASS
