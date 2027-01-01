@@ -1,0 +1,1 @@
+33 power-cut boundaries; old/new recovery, CRC fallback and generation wrap: PASS

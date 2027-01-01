@@ -1,0 +1,2 @@
+Pages 0..1
+Geometry and range checks: PASS

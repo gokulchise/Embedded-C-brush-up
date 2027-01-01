@@ -1,0 +1,2 @@
+A5 01 00 C8 AC 00 
+48 single-bit corruptions rejected: PASS
