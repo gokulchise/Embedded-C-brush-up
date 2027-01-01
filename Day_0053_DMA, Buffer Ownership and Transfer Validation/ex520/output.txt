@@ -1,0 +1,1 @@
+RX/TX direction, fixed endpoint and count: PASS
