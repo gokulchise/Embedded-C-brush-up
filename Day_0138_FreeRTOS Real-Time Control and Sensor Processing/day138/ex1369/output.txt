@@ -1,0 +1,2 @@
+10000 rolling average updates: PASS
+PASS: host test double (not kernel execution)

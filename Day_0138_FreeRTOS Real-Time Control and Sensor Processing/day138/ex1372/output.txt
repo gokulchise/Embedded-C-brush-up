@@ -1,0 +1,2 @@
+52488 alarm state checks: PASS
+PASS: host test double (not kernel execution)

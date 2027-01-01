@@ -1,0 +1,2 @@
+1280 sample validations: PASS
+PASS: host test double (not kernel execution)

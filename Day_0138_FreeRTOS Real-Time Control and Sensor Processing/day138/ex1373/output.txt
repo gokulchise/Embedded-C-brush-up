@@ -1,0 +1,2 @@
+16384 release latency checks: PASS
+PASS: host test double (not kernel execution)
