@@ -1,0 +1,2 @@
+10000 cycle samples; saturation: PASS
+PASS: host test double (not kernel execution)

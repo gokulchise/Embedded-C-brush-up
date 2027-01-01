@@ -1,0 +1,2 @@
+40 power lease decisions: PASS
+PASS: host test double (not kernel execution)
