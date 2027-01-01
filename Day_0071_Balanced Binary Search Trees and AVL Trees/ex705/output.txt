@@ -1,0 +1,1 @@
+31 ceiling queries; 496 intervals: PASS
