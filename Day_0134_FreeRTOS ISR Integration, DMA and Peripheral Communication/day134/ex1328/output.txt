@@ -1,0 +1,2 @@
+1000 binary ISR handoff cycles: PASS
+PASS: host test double (not kernel execution)

@@ -1,0 +1,2 @@
+1000 stream partial-write and wrap cycles: PASS
+PASS: host test double (not kernel execution)
