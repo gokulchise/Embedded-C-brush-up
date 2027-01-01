@@ -1,0 +1,1 @@
+ASCII TEMP1 accepted; non-ASCII and empty rejected: PASS
