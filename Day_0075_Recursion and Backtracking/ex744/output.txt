@@ -1,0 +1,1 @@
+512 obstacle configurations compared with BFS: PASS

@@ -1,0 +1,1 @@
+Choose(8,3)=56; 90 cases: PASS
