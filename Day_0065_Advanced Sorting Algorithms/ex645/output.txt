@@ -1,0 +1,1 @@
+25 stream combinations and capacity rejection verified.
