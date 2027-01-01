@@ -1,0 +1,1 @@
+Capacity=7; 100000 FIFO transfers; full/empty/wrap PASS

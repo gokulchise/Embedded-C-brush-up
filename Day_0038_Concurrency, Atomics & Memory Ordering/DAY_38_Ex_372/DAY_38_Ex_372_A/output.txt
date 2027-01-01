@@ -1,0 +1,1 @@
+Count=10000 sum=30000; invariant PASS

@@ -1,0 +1,1 @@
+Predicate wait and early publication: PASS

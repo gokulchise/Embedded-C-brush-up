@@ -1,0 +1,1 @@
+Atomic unsigned lock-free: yes; values 42,30; PASS
