@@ -1,0 +1,1 @@
+28800 broadcast wait configurations: PASS
