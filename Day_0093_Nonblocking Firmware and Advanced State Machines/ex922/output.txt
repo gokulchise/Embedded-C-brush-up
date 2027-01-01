@@ -1,0 +1,1 @@
+Both direction transitions; stop/restart dead time: PASS
