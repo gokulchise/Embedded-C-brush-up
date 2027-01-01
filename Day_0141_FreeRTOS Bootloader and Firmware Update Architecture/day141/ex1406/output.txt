@@ -1,0 +1,2 @@
+524288 boot state checks; rollback and confirmation: PASS
+PASS: host test double (not kernel execution)
