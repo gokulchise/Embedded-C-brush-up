@@ -1,0 +1,1 @@
+Fixed delay=230 ms; phase locked=200 ms: PASS

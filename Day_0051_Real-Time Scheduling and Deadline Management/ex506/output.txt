@@ -1,0 +1,2 @@
+ABB-ABB-A-BBA--BAB--
+Feasible: 9 jobs, 7 idle ticks; overloaded misses=3: PASS
