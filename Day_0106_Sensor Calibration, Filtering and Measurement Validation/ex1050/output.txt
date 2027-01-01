@@ -1,0 +1,1 @@
+256 rolling averages; invalid rollback: PASS

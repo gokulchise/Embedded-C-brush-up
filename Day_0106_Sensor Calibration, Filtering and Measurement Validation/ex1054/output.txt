@@ -1,0 +1,1 @@
+2048 stuck-value state checks: PASS
