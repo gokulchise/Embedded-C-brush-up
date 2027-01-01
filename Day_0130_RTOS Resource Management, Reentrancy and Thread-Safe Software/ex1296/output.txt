@@ -1,0 +1,1 @@
+10000 configuration updates; 20000 publications; 30000 concurrent snapshots: PASS

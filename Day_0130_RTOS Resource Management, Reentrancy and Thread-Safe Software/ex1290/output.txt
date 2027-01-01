@@ -1,0 +1,1 @@
+1000 contended try-locks; available lock: PASS
