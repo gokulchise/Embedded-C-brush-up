@@ -1,0 +1,1 @@
+ABCDEF; offset and extent checks: PASS

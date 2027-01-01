@@ -1,0 +1,1 @@
+Two trial launches; next boot falls back: PASS

@@ -1,0 +1,3 @@
+Failed trials: B B A
+Confirmed trial: B B
+No eligible image -> recovery: PASS
