@@ -1,0 +1,1 @@
+ADC 1500 -> 1350.00 mV; 4096 queries: PASS

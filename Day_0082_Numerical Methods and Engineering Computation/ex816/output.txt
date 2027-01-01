@@ -1,0 +1,2 @@
+Gain=0.800000 offset=10.000 mV; ADC 1500 -> 1210.000 mV
+252 exact calibration models; residual and degeneracy rollback: PASS

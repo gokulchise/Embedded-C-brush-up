@@ -1,0 +1,1 @@
+Integral=0.3333435059; 11 resolutions; rollback: PASS

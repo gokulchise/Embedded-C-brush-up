@@ -1,0 +1,1 @@
+Integral=0.2000000005; 10 resolutions: PASS
