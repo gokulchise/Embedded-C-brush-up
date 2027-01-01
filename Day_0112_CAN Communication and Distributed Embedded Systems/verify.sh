@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+tmp=$(mktemp -d)
+bin="$tmp/test"
+trap 'rm -rf "$tmp"' EXIT
+for d in ex*; do
+ echo "$d"
+ gcc -std=c11 -O1 -g -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Wundef -Werror -fsanitize=address,undefined -fno-sanitize-recover=all -no-pie "$d/module.c" "$d/main.c" -o "$bin"
+ "$bin"
+done

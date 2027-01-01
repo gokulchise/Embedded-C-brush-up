@@ -1,0 +1,5 @@
+125000 bps: prescaler=42 BS1=6 BS2=1
+250000 bps: prescaler=21 BS1=6 BS2=1
+500000 bps: prescaler=12 BS1=5 BS2=1
+1000000 bps: prescaler=6 BS1=5 BS2=1
+4 exact rates and impossible rate: PASS
