@@ -1,0 +1,1 @@
+10000 opposing transfers; total=20000; PASS

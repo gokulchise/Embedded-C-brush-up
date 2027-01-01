@@ -1,0 +1,1 @@
+Version=10001; stale commit rejected; coherent snapshots PASS
