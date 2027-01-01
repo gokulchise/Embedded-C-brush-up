@@ -1,0 +1,2 @@
+2048 fanout configurations: PASS
+PASS: host test double (not kernel execution)

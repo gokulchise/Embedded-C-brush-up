@@ -1,0 +1,2 @@
+128256 configuration decisions: PASS
+PASS: host test double (not kernel execution)

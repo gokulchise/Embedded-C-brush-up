@@ -1,0 +1,2 @@
+1000 buffer ownership cycles; exhaustion: PASS
+PASS: host test double (not kernel execution)
