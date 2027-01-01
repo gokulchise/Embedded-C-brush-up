@@ -1,0 +1,2 @@
+Calibrated: -90.0 30.0 605.0
+729 vector transforms; invalid input rollback: PASS

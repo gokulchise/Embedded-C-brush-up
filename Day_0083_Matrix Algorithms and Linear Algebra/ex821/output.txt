@@ -1,0 +1,1 @@
+2401 determinants; singular matrix: PASS
