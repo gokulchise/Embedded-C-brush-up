@@ -1,0 +1,7 @@
+/mnt/data/mastery_387_406/day40/ex393/main.c: In function ‘main’:
+/mnt/data/mastery_387_406/day40/ex393/main.c:13:27: error: ‘_Generic’ selector of type ‘void *’ is not compatible with any association
+   13 | #define VALUE(x) _Generic((x),uint16_t:u16,uint32_t:u32)(x)
+      |                           ^
+/mnt/data/mastery_387_406/day40/ex393/main.c:17:7: note: in expansion of macro ‘VALUE’
+   17 | (void)VALUE((void *)0);
+      |       ^~~~~

@@ -1,0 +1,4 @@
+TEMP: 100 ms
+VOLT: 200 ms
+CURRENT: 50 ms
+Synchronized metadata: PASS

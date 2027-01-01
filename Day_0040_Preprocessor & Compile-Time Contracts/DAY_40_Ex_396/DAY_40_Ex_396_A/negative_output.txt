@@ -1,0 +1,19 @@
+/mnt/data/mastery_387_406/day40/ex396/main.c: In function ‘entry’:
+/mnt/data/mastery_387_406/day40/ex396/main.c:26:24: error: duplicate case value
+   26 | #define CASE(n,id,l,f) case CMD_##n: *out=(Entry){#n,l,f};return true;
+      |                        ^~~~
+/mnt/data/mastery_387_406/day40/ex396/main.c:19:59: note: in expansion of macro ‘CASE’
+   19 | #define LIST(X) X(CONFIG,16,2,config) X(START,32,0,start) X(STOP,STOP_ID,0,stop)
+      |                                                           ^
+/mnt/data/mastery_387_406/day40/ex396/main.c:27:54: note: in expansion of macro ‘LIST’
+   27 | static bool entry(unsigned id,Entry *out){switch(id){LIST(CASE) default:return false;}}
+      |                                                      ^~~~
+/mnt/data/mastery_387_406/day40/ex396/main.c:26:24: note: previously used here
+   26 | #define CASE(n,id,l,f) case CMD_##n: *out=(Entry){#n,l,f};return true;
+      |                        ^~~~
+/mnt/data/mastery_387_406/day40/ex396/main.c:19:17: note: in expansion of macro ‘CASE’
+   19 | #define LIST(X) X(CONFIG,16,2,config) X(START,32,0,start) X(STOP,STOP_ID,0,stop)
+      |                 ^
+/mnt/data/mastery_387_406/day40/ex396/main.c:27:54: note: in expansion of macro ‘LIST’
+   27 | static bool entry(unsigned id,Entry *out){switch(id){LIST(CASE) default:return false;}}
+      |                                                      ^~~~

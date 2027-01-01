@@ -1,0 +1,3 @@
+/mnt/data/mastery_387_406/day40/ex389/main.c:17:1: error: static assertion failed: "reserved word width"
+   17 | _Static_assert(sizeof(((Regs *)0)->reserved)==4U,"reserved word width");
+      | ^~~~~~~~~~~~~~

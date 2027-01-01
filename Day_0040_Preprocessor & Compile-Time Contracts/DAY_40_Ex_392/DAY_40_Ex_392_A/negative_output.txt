@@ -1,0 +1,19 @@
+/mnt/data/mastery_387_406/day40/ex392/main.c: In function ‘lookup’:
+/mnt/data/mastery_387_406/day40/ex392/main.c:18:19: error: duplicate case value
+   18 | #define CASE(n,v) case CMD_##n: return #n;
+      |                   ^~~~
+/mnt/data/mastery_387_406/day40/ex392/main.c:15:33: note: in expansion of macro ‘CASE’
+   15 | #define COMMANDS(X) X(START,16) X(STOP,STOP_ID) X(RESET,100)
+      |                                 ^
+/mnt/data/mastery_387_406/day40/ex392/main.c:19:51: note: in expansion of macro ‘COMMANDS’
+   19 | static const char *lookup(unsigned id){switch(id){COMMANDS(CASE) default:return NULL;}}
+      |                                                   ^~~~~~~~
+/mnt/data/mastery_387_406/day40/ex392/main.c:18:19: note: previously used here
+   18 | #define CASE(n,v) case CMD_##n: return #n;
+      |                   ^~~~
+/mnt/data/mastery_387_406/day40/ex392/main.c:15:21: note: in expansion of macro ‘CASE’
+   15 | #define COMMANDS(X) X(START,16) X(STOP,STOP_ID) X(RESET,100)
+      |                     ^
+/mnt/data/mastery_387_406/day40/ex392/main.c:19:51: note: in expansion of macro ‘COMMANDS’
+   19 | static const char *lookup(unsigned id){switch(id){COMMANDS(CASE) default:return NULL;}}
+      |                                                   ^~~~~~~~

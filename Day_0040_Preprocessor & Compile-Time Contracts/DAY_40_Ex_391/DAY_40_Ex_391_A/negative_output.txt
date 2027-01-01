@@ -1,0 +1,3 @@
+/mnt/data/mastery_387_406/day40/ex391/main.c:21:1: error: static assertion failed: "sensor requires bus"
+   21 | _Static_assert(!SENSOR||BUS,"sensor requires bus");
+      | ^~~~~~~~~~~~~~

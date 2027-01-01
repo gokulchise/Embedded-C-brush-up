@@ -1,0 +1,2 @@
+Log 1
+Logging=1 argument evaluations=1; PASS
