@@ -1,0 +1,1 @@
+READ -> REED: 1; 64 pairs: PASS
