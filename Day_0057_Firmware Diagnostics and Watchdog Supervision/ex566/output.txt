@@ -1,0 +1,2 @@
+Feed at 40 ticks; stale votes rejected
+Missing task bit=4; expired at 100 ticks; fault latched: PASS

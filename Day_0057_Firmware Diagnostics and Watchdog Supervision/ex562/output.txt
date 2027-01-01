@@ -1,0 +1,1 @@
+100-tick interval; suppressed=2; rollover: PASS

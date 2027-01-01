@@ -1,0 +1,1 @@
+Three watchdog resets; explicit stable recovery: PASS

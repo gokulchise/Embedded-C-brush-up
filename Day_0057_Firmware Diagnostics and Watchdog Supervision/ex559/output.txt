@@ -1,0 +1,1 @@
+80 single-bit corruptions rejected; retained record: PASS

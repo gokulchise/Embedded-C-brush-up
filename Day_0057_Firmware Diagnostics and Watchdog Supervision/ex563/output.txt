@@ -1,0 +1,1 @@
+Feed window [40,100); early/late/unhealthy: PASS
